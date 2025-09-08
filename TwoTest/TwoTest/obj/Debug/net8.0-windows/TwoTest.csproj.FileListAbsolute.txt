@@ -1,0 +1,17 @@
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\bin\Debug\net8.0-windows\TwoTest.exe
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\bin\Debug\net8.0-windows\TwoTest.deps.json
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\bin\Debug\net8.0-windows\TwoTest.runtimeconfig.json
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\bin\Debug\net8.0-windows\TwoTest.dll
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\bin\Debug\net8.0-windows\TwoTest.pdb
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.registerForm.resources
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.MainFomr.resources
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.csproj.GenerateResource.cache
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.AssemblyInfoInputs.cache
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.AssemblyInfo.cs
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.csproj.CoreCompileInputs.cache
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.dll
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\refint\TwoTest.dll
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.pdb
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\TwoTest.genruntimeconfig.cache
+C:\Users\Marvs\source\repos\TwoTest\TwoTest\obj\Debug\net8.0-windows\ref\TwoTest.dll
